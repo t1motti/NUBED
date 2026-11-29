@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUBED — Where rest becomes ritual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="logo">NUBED <span>— sleep</span></div>
+            </div>
+            <nav class="header-nav">
+                <a href="#">Mattresses</a>
+                <a href="#">Consultation</a>
+                <a href="#">Journal</a>
+            </nav>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Where rest becomes ritual</h1>
+                <p>Handcrafted comfort meets architectural minimalism. Discover the purest sleep of your life with NUBED's luxuriously silent mattresses.</p>
+                <button class="btn-primary" onclick="document.getElementById('collection').scrollIntoView({behavior: 'smooth'})">
+                    Explore collection
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1000&auto=format&fit=crop" alt="Luxury bedroom">
+            </div>
+        </section>
+
+        <!-- Collection Section -->
+        <section id="collection">
+            <div class="section-header">
+                <div class="line"></div>
+                <h2>Silent collection</h2>
+            </div>
+
+            <div class="grid">
+                <!-- Card 1 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c?q=80&w=800&auto=format&fit=crop" alt="Aether Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Aether</h3>
+                        <p class="card-desc">Breathable organic cotton cover with cooling gel memory foam.</p>
+                        <div class="card-footer">
+                            <div class="price">$1,290 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=800&auto=format&fit=crop" alt="Silent Peak Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Silent Peak</h3>
+                        <p class="card-desc">Individually wrapped pocket springs + natural latex layer.</p>
+                        <div class="card-footer">
+                            <div class="price">$1,790 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?q=80&w=800&auto=format&fit=crop" alt="Lunar Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Lunar</h3>
+                        <p class="card-desc">Plush Euro top with micro-coil support. Weightless feeling.</p>
+                        <div class="card-footer">
+                            <div class="price">$2,190 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?q=80&w=800&auto=format&fit=crop" alt="Monolith Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Monolith</h3>
+                        <p class="card-desc">Firm support for back sleepers. Zero motion transfer.</p>
+                        <div class="card-footer">
+                            <div class="price">$1,590 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1523755231516-e43fd2e8dca5?q=80&w=800&auto=format&fit=crop" alt="Vellum Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Vellum</h3>
+                        <p class="card-desc">Wool & cashmere blend cover, medium-soft profile.</p>
+                        <div class="card-footer">
+                            <div class="price">$2,490 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=800&auto=format&fit=crop" alt="Nimbus Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Nimbus</h3>
+                        <p class="card-desc">Hybrid with 5-zone ergonomic support. Breathable airflow.</p>
+                        <div class="card-footer">
+                            <div class="price">$1,990 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 7 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?q=80&w=800&auto=format&fit=crop" alt="Ciel Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Ciel</h3>
+                        <p class="card-desc">Ultra-premium Tencel cover. CertiPUR foams, elegant finish.</p>
+                        <div class="card-footer">
+                            <div class="price">$2,790 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 8 -->
+                <article class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=800&auto=format&fit=crop" alt="Obsidian Mattress">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Obsidian</h3>
+                        <p class="card-desc">Charcoal-infused memory foam + high-density base.</p>
+                        <div class="card-footer">
+                            <div class="price">$1,350 <span>USD</span></div>
+                            <svg class="arrow-btn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section class="form-section">
+            <div class="form-info">
+                <h2>Private<br>consultation</h2>
+                <p>Schedule an in-studio or virtual appointment. Our sleep experts will guide you to the perfect support — no pressure, just pure expertise.</p>
+                <div class="feature-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Tailored recommendations
+                </div>
+            </div>
+
+            <div class="form-container">
+                <div class="form-content" id="formContent">
+                    <form id="consultationForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="e.g. James Montgomery" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="hello@nubed.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Preferred contact time (no specific date)</label>
+                            <select id="time" required>
+                                <option value="" disabled selected>Select a time</option>
+                                <option value="morning">Morning (9AM – 12PM)</option>
+                                <option value="afternoon">Afternoon (12PM – 5PM)</option>
+                                <option value="evening">Evening (5PM – 8PM)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Additional notes (optional)</label>
+                            <input type="text" id="notes" placeholder="Your sleep preferences or questions">
+                        </div>
+                        <button type="submit" class="btn-submit" id="submitBtn">
+                            Request consultation
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="success-message" id="successMessage">
+                    <div class="check-circle">
+                        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </div>
+                    <h3 style="font-family: var(--font-serif); font-size: 28px; margin-bottom: 8px;">Request received</h3>
+                    <p style="color: var(--text-muted); font-size: 14px;">Our sleep expert will contact you shortly to confirm.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div>© 2025 NUBED — silent luxury, pure rest.</div>
+            <div class="footer-credit">Designed for deep sleep · Minimalist Ethos · Powered by <span>Tymofiej Husakov</span></div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
